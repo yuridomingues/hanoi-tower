@@ -7,5 +7,5 @@ def towers_of_hanoi(n, source, auxiliary, target):
     towers_of_hanoi(n - 1, auxiliary, source, target)
 
 
-n_disks = 2
+n_disks = 3
 towers_of_hanoi(n_disks, "A", "B", "C")
